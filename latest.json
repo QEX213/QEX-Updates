@@ -1,18 +1,18 @@
 {
-  "version": "0.1.2",
-  "pub_date": "2026-12-28T13:09:14Z",
+  "version": "0.1.4",
+  "pub_date": "2026-12-29T01:49:03Z",
   "platforms": {
     "darwin-x86_64": {
-      "url": "https://raw.githubusercontent.com/MeRomart/QEX-Updates/main/v0.1.2/QEX-0.1.2.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOG9QM1pqZlpiZmo0UlYvYTE1ZXg0YWpzcHpDOS8zQWVUeThOSmNoaU1nOTVGUERxSFVjVU5xcXVOcHpGdXh6ZUxGS0hxRjN5TXdrRGc4YzFXclJrOW42YTlhaU8wMEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYzMzU0CWZpbGU6UUVYLTAuMS4yLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMgpTaHlWbm1MYzRCOTFad3NuY1dtUC9Da1YvL3MvNXpjRXZhU21JdVpZVzNGcmRUc1I5NXZEVHk1NnJJSkVBSjN3RFBEK2FNRmdEZWJIN3VHSDZ2ZUdDQT09Cg=="
+      "url": "https://raw.githubusercontent.com/MeRomart/QEX-Updates/main/v0.1.4/QEX-0.1.4.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOG9QM1pqZlpiZml1bEZGaHJNakRiUWRVVFhzb1JnOTRCM2F3WEIzSGJ3dmIzTjBTUnFLVUtFemlmamJXNTNFTno1bWNzYVhLNHlPMFJIcVgycjVrQWcvNDhnSEUxS3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk1MTY0CWZpbGU6UUVYLTAuMS40LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNApzL0tENEJxV2FocHJUaTkrR3RCeENzVTBsOE9TK1JIVExzamNYTzBZQVlodk5QcVdtQmRwMTFYNy8vSDVoZDlTdzVtcG1XQ1dMRE9iTEpmVVM1V0dEZz09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://raw.githubusercontent.com/MeRomart/QEX-Updates/main/v0.1.2/QEX-0.1.2.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOG9QM1pqZlpiZmo0UlYvYTE1ZXg0YWpzcHpDOS8zQWVUeThOSmNoaU1nOTVGUERxSFVjVU5xcXVOcHpGdXh6ZUxGS0hxRjN5TXdrRGc4YzFXclJrOW42YTlhaU8wMEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYzMzU0CWZpbGU6UUVYLTAuMS4yLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMgpTaHlWbm1MYzRCOTFad3NuY1dtUC9Da1YvL3MvNXpjRXZhU21JdVpZVzNGcmRUc1I5NXZEVHk1NnJJSkVBSjN3RFBEK2FNRmdEZWJIN3VHSDZ2ZUdDQT09Cg=="
+      "url": "https://raw.githubusercontent.com/MeRomart/QEX-Updates/main/v0.1.4/QEX-0.1.4.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOG9QM1pqZlpiZml1bEZGaHJNakRiUWRVVFhzb1JnOTRCM2F3WEIzSGJ3dmIzTjBTUnFLVUtFemlmamJXNTNFTno1bWNzYVhLNHlPMFJIcVgycjVrQWcvNDhnSEUxS3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk1MTY0CWZpbGU6UUVYLTAuMS40LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNApzL0tENEJxV2FocHJUaTkrR3RCeENzVTBsOE9TK1JIVExzamNYTzBZQVlodk5QcVdtQmRwMTFYNy8vSDVoZDlTdzVtcG1XQ1dMRE9iTEpmVVM1V0dEZz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/MeRomart/QEX-Updates/main/v0.1.2/QEX-0.1.2-Setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOG9QM1pqZlpiZnM4ZVpXdU8vSndqQmYvWUZpZGpiMmRYR2lncjFGM3B6RGVuTW1IeWlwamhUN1k3cjI0a2pQVk5uVWdkdjlRMUFiTkp5ZnlzaThUd2VKSjJVaDZ1MUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYzMzU0CWZpbGU6UUVYLTAuMS4yLVNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yCnU2ZjFra2k0eG9VUzVOcmNzZHpqbmdjOUR0M2MrTitGRlMzMUNsRXVmQ0t6cGtWWitJVjB4dXpEaCtmZlJEV2IyMWRpUllzTnlYL2NMMUZBT0Z0M0NnPT0K"
+      "url": "https://raw.githubusercontent.com/MeRomart/QEX-Updates/main/v0.1.4/QEX-0.1.4-Setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOG9QM1pqZlpiZm1XVFNzVkhTMlE2dmNRQk9yaXB2VVlhSFpwckNiekpTNlFWY29qM0dVWDRtVUQzMFpvb1ZRWkN1cllVMDBjSFdQcTd2MSs3elM3ZC8vTzBjSUJLOFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA4OTQzCWZpbGU6UUVYLTAuMS40LVNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40CnEzYU10eS9hWEdaVnlKeU9CUWFIaGhmV3RVT3lZZEpsSDYyRHRwcjY1aCtvb00zd1l4emNOSkwrTXhHclh1dXNjdFJiR1E1Vngxa0dwUHc5VXdrcURnPT0K"
     }
   }
 }
